@@ -1,77 +1,109 @@
-<div align="center">
+# AWO Multi-Code Encryptor
 
-  <img src="https://em-content.zobj.net/source/apple/391/locked_1f512.png" width="150" height="150" alt="AWO 150px Lock Emoji" />
+A single-file, browser-based source code encoder for **PHP**, **JavaScript**, and **HTML/CSS** — built by **AWO**. No backend, no dependencies, no installation. Open the file, paste your code, and get an obfuscated/encoded version instantly.
 
-  <h1>⚡ AWO MULTI-CODE ENCRYPTOR ⚡</h1>
-  <p>
-    <b>Matrix Terminal UI • PHP, JavaScript &amp; HTML/CSS Source Code Encoder</b>
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/Brand-AWO%20Official-00e676?style=for-the-badge&logoColor=black" alt="AWO Brand" />
-    <img src="https://img.shields.io/badge/Modes-PHP%20%7C%20JS%20%7C%20HTML-12452a?style=for-the-badge" alt="Modes" />
-    <img src="https://img.shields.io/badge/Theme-Hacker%20Rain%20%26%20Light-0b1c10?style=for-the-badge" alt="Theme" />
-  </p>
-
-  <br />
-
-  <p>
-    <a href="https://www.youtube.com/@abdullahofficial.195" target="_blank">
-      <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-    </a>
-    <a href="https://www.tiktok.com/@Abdullahwaniceofficial" target="_blank">
-      <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-    </a>
-    <a href="https://www.facebook.com/abdullahwainceofficial" target="_blank">
-      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-    </a>
-    <a href="https://wa.me/923480752989" target="_blank">
-      <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-    </a>
-    <a href="https://github.com/Abdullah-king-on" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
-
-  <p>
-    <a href="https://awo-portfolio-lake.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/🌐%20AWO%20Portfolio-0ea5e9?style=for-the-badge" alt="Portfolio" />
-    </a>
-    <a href="https://awo-hosting-web.kesug.com/" target="_blank">
-      <img src="https://img.shields.io/badge/🚀%20AWO%20Hosting%20(Kesug)-6366f1?style=for-the-badge" alt="AWO Hosting Kesug" />
-    </a>
-    <a href="https://awo-hosting-web.is-best.net/" target="_blank">
-      <img src="https://img.shields.io/badge/⚡%20AWO%20Hosting%20(Best.Net)-059669?style=for-the-badge" alt="AWO Hosting Best Net" />
-    </a>
-  </p>
-
-</div>
+![Theme](https://img.shields.io/badge/theme-cyber--hacker-00e676?style=flat-square)
+![Stack](https://img.shields.io/badge/stack-HTML5%20%7C%20CSS3%20%7C%20JS-121212?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-39ff9a?style=flat-square)
 
 ---
 
 ## ✨ Features
 
-| Feature | Details |
-| :--- | :--- |
-| 🐘 **PHP Code Encryptor** | Encodes PHP code into multi-layer Base64 with `base64_decode` + `eval` loader |
-| ⚡ **JavaScript Obfuscator** | Encodes JS into multi-layer Base64 with `Uint8Array` + `TextDecoder` loader |
-| 🌐 **HTML / CSS Encoder** | Wraps HTML &amp; CSS source into an encoded loader with one-click copy &amp; download |
-| 🌧️ **Matrix Hacker Theme** | Falling code canvas in dark mode plus clean light mode toggle |
-| 🔗 **Quick Links Menu** | Fast access to all AWO social channels, portfolio, and hosting portals |
+- **Multi-language support**
+  - 🐘 PHP — wraps code in a `base64_decode` + `eval()` loader
+  - 🟨 JavaScript — wraps code in a `atob()` + `Function()` loader
+  - 🌐 HTML/CSS — wraps a full page in an encoded `document.write()` loader
+- **Layered encoding** — choose 1 to 3 layers of Base64 encoding for extra obfuscation
+- **One-click actions** — Encrypt, Copy, Download, Clear, PHP sample loader
+- **Live byte counters** — see input/output size in real time
+- **Day / Night mode** — dark hacker-green theme by default, with a light mode toggle (saved in `localStorage`)
+- **Animated code-rain background** — subtle Matrix-style effect in dark mode (auto-disabled for users with reduced-motion preference)
+- **Zero dependencies** — pure HTML, CSS, and vanilla JavaScript in one file
+- **Quick links menu** — YouTube, Portfolio, Hosting, GitHub, Facebook, WhatsApp
 
 ---
 
-## 🛠️ How to Use
+## 🚀 Getting Started
 
-1. Open `index.html` in your browser or host it on **GitHub Pages**, **Vercel**, or your web hosting.
-2. Paste your **PHP**, **JavaScript**, or **HTML/CSS** source code into the input box.
-3. Choose your mode and set encoding layers (`1` to `3`), then click **Encrypt Source Code**.
-4. Use **Copy Code** or **Download File** to save the result.
+No build step, no npm install. Just open the file in any modern browser.
 
-> ⚠️ **Educational Disclaimer:** This project is created strictly for educational learning and web development demonstration purposes.
+```bash
+git clone https://github.com/<your-username>/awo-multi-code-encryptor.git
+cd awo-multi-code-encryptor
+```
+
+Then open `index.html` (also saved as `index.html5`) directly in your browser, or serve it locally:
+
+```bash
+# Python
+python3 -m http.server 8000
+
+# Node
+npx serve .
+```
+
+Visit `http://localhost:8000` in your browser.
 
 ---
 
-<div align="center">
-  <b>AWO Official • © 2026</b>
-</div>
+## 🛠 How to Use
+
+1. **Paste your source code** into the input box.
+2. **Select the code type**: PHP, JavaScript, or HTML/CSS.
+3. **Choose encoding layers** (1–3) — more layers means more nested encoding.
+4. Click **🔒 Encrypt Source Code**.
+5. **Copy** the result or **Download** it as a ready-to-use file.
+
+> **Note:** This tool performs reversible Base64-based encoding/obfuscation, not cryptographic encryption. It is meant to make source code harder to read at a glance (e.g. for deployment or distribution), not to provide security against a determined reader.
+
+---
+
+## 📂 Project Structure
+
+```
+awo-multi-code-encryptor/
+└── index.html   # Full app: markup, styles, and logic in one file (also index.html5)
+```
+
+---
+
+## 🎨 Customization
+
+All colors are CSS custom properties defined under `:root` (dark theme) and `body.light` (light theme), so the palette can be restyled without touching the layout or logic:
+
+```css
+:root {
+  --bg: #020a05;
+  --primary: #00e676;
+  --accent: #b6ff3b;
+  /* ... */
+}
+```
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you'd like to change.
+
+1. Fork the repo
+2. Create your branch (`git checkout -b feature/your-feature`)
+3. Commit your changes
+4. Push and open a PR
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
+
+---
+
+## 👤 Author
+
+**AWO** (Abdullah)
+- YouTube: [@abdullahofficial.195](https://www.youtube.com/@abdullahofficial.195)
+- GitHub: [Abdullah-king-on](https://github.com/Abdullah-king-on)
+- Facebook: [abdullahwainceofficial](https://www.facebook.com/abdullahwainceofficial)
+- WhatsApp: [Contact](https://wa.me/923480752989)
